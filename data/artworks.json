@@ -1,0 +1,290 @@
+[
+  {
+    "id": 1,
+    "date": "2026-03-06",
+    "title": "Venüs'ün Doğuşu",
+    "image": "assets/images/birth-of-venus.jpg",
+    "artist": "Sandro Botticelli",
+    "period": "Erken Rönesans",
+    "region": "Floransa, İtalya",
+    "year": "c. 1484–1486",
+    "description": "Rönesans'ın en ünlü tablolarından biri olan bu eser, denizden çıkan Venüs tanrıçasını bir deniz kabuğunun üzerinde tasvir eder. Medici ailesi tarafından sipariş edilen tablo, mitoloji ile Rönesans idealizmini ustalıkla birleştirir.",
+    "options": {
+      "artist": { "correct": "Sandro Botticelli",  "wrong": ["Leonardo da Vinci", "Raffaello", "Michelangelo"] },
+      "period": { "correct": "Erken Rönesans",       "wrong": ["Barok", "Maniyerizm", "Yüksek Rönesans"] },
+      "region": { "correct": "Floransa, İtalya",     "wrong": ["Venedik, İtalya", "Roma, İtalya", "Milano, İtalya"] }
+    }
+  },
+  {
+    "id": 2,
+    "date": "2026-03-07",
+    "title": "Mona Lisa",
+    "image": "assets/images/mona-lisa.jpg",
+    "artist": "Leonardo da Vinci",
+    "period": "Yüksek Rönesans",
+    "region": "Floransa, İtalya",
+    "year": "c. 1503–1519",
+    "description": "Dünyanın en tanınan tablosu olan Mona Lisa, gizemli gülümsemesiyle büyülemeye devam etmektedir. Leonardo, sfumato tekniğiyle ışık ve gölge geçişlerini ustalıkla yumuşatmış; tabloya adeta ruh vermiştir.",
+    "options": {
+      "artist": { "correct": "Leonardo da Vinci",  "wrong": ["Raffaello", "Michelangelo", "Sandro Botticelli"] },
+      "period": { "correct": "Yüksek Rönesans",     "wrong": ["Erken Rönesans", "Barok", "Maniyerizm"] },
+      "region": { "correct": "Floransa, İtalya",    "wrong": ["Roma, İtalya", "Venedik, İtalya", "Milano, İtalya"] }
+    }
+  },
+  {
+    "id": 3,
+    "date": "2026-03-08",
+    "title": "Atina Okulu",
+    "image": "assets/images/school-of-athens.jpg",
+    "artist": "Raffaello",
+    "period": "Yüksek Rönesans",
+    "region": "Roma, İtalya",
+    "year": "1509–1511",
+    "description": "Vatikan'daki Apostolik Saray'ı süsleyen bu freskoda tüm zamanların büyük filozofları bir arada resmedilmiştir. Merkezde Platon ve Aristoteles yer alırken etraflarında Sokrates, Öklid ve Pisagor gibi düşünürler bulunmaktadır.",
+    "options": {
+      "artist": { "correct": "Raffaello",         "wrong": ["Michelangelo", "Leonardo da Vinci", "Tiziano"] },
+      "period": { "correct": "Yüksek Rönesans",    "wrong": ["Erken Rönesans", "Maniyerizm", "Barok"] },
+      "region": { "correct": "Roma, İtalya",       "wrong": ["Floransa, İtalya", "Venedik, İtalya", "Napoli, İtalya"] }
+    }
+  },
+  {
+    "id": 4,
+    "date": "2026-03-09",
+    "title": "Adem'in Yaratılışı",
+    "image": "assets/images/creation-of-adam.jpg",
+    "artist": "Michelangelo",
+    "period": "Yüksek Rönesans",
+    "region": "Roma, İtalya",
+    "year": "c. 1508–1512",
+    "description": "Vatikan'daki Sistine Şapeli'nin tavanına yapılan bu fresko, Tanrı'nın Adem'e yaşam bahşettiği anı tasvir eder. Birbirine değmek üzere olan iki parmak, sanat tarihinin en simgesel tasvirlerinden biri haline gelmiştir.",
+    "options": {
+      "artist": { "correct": "Michelangelo",      "wrong": ["Raffaello", "Leonardo da Vinci", "Sandro Botticelli"] },
+      "period": { "correct": "Yüksek Rönesans",    "wrong": ["Erken Rönesans", "Maniyerizm", "Barok"] },
+      "region": { "correct": "Roma, İtalya",       "wrong": ["Floransa, İtalya", "Venedik, İtalya", "Milano, İtalya"] }
+    }
+  },
+  {
+    "id": 5,
+    "date": "2026-03-10",
+    "title": "İnci Küpeli Kız",
+    "image": "assets/images/girl-pearl-earring.jpg",
+    "artist": "Johannes Vermeer",
+    "period": "Hollanda Altın Çağı",
+    "region": "Hollanda",
+    "year": "c. 1665",
+    "description": "\"Kuzeyin Mona Lisa'sı\" olarak da anılan bu portre, egzotik bir kıyafet giymiş ve büyük bir inci küpe takmış isimsiz bir modeli betimler. Vermeer'in ışık ve doku konusundaki olağanüstü ustalığını gözler önüne serer.",
+    "options": {
+      "artist": { "correct": "Johannes Vermeer",  "wrong": ["Rembrandt van Rijn", "Frans Hals", "Jan Steen"] },
+      "period": { "correct": "Hollanda Altın Çağı", "wrong": ["Barok", "Rokoko", "İzlenimcilik"] },
+      "region": { "correct": "Hollanda",           "wrong": ["Belçika", "Fransa", "Almanya"] }
+    }
+  },
+  {
+    "id": 6,
+    "date": "2026-03-11",
+    "title": "Yıldızlı Gece",
+    "image": "assets/images/starry-night.jpg",
+    "artist": "Vincent van Gogh",
+    "period": "Post-İzlenimcilik",
+    "region": "Fransa",
+    "year": "1889",
+    "description": "Van Gogh'un Saint-Paul-de-Mausole hastanesindeyken yarattığı bu tablo, küçük bir kasabanın üzerinde dönen fırtınalı bir gece göğünü tasvir eder. Duygusal yoğunluğu ve özgün fırça darbeleriyle Batı sanatının en tanınan eserlerinden biri olmuştur.",
+    "options": {
+      "artist": { "correct": "Vincent van Gogh", "wrong": ["Paul Gauguin", "Paul Cézanne", "Georges Seurat"] },
+      "period": { "correct": "Post-İzlenimcilik", "wrong": ["İzlenimcilik", "Fovizm", "Dışavurumculuk"] },
+      "region": { "correct": "Fransa",            "wrong": ["Hollanda", "Belçika", "Almanya"] }
+    }
+  },
+  {
+    "id": 7,
+    "date": "2026-03-12",
+    "title": "Kanagawa'daki Büyük Dalga",
+    "image": "assets/images/great-wave.jpg",
+    "artist": "Katsushika Hokusai",
+    "period": "Edo Dönemi",
+    "region": "Japonya",
+    "year": "c. 1831",
+    "description": "Hokusai'nin \"Fuji'nin Otuz Altı Görünümü\" serisinin en ünlü eseri olan bu tahta baskı, balıkçı teknelerini tehdit eden dev bir dalgayı ve arka planda Fuji Dağı'nı tasvir eder. Dünyada en çok tanınan Japon sanat eserlerinden biridir.",
+    "options": {
+      "artist": { "correct": "Katsushika Hokusai", "wrong": ["Utagawa Hiroshige", "Kitagawa Utamaro", "Utagawa Kuniyoshi"] },
+      "period": { "correct": "Edo Dönemi",          "wrong": ["Meiji Dönemi", "Heian Dönemi", "Kamakura Dönemi"] },
+      "region": { "correct": "Japonya",             "wrong": ["Çin", "Kore", "Vietnam"] }
+    }
+  },
+  {
+    "id": 8,
+    "date": "2026-03-13",
+    "title": "Las Meninas",
+    "image": "assets/images/las-meninas.jpg",
+    "artist": "Diego Velázquez",
+    "period": "Barok",
+    "region": "İspanya",
+    "year": "1656",
+    "description": "Batı resminin en çok analiz edilen eserlerinden biri olan Las Meninas, küçük İspanya Prensesi'ni nedimelerinin arasında gösterir. Tablonun içinde kendisine de yer veren Velázquez, perspektif ve yansıma konusundaki ustalığını sergiler.",
+    "options": {
+      "artist": { "correct": "Diego Velázquez",   "wrong": ["Francisco Goya", "El Greco", "Francisco de Zurbarán"] },
+      "period": { "correct": "Barok",              "wrong": ["Rönesans", "Maniyerizm", "Rokoko"] },
+      "region": { "correct": "İspanya",            "wrong": ["Portekiz", "İtalya", "Fransa"] }
+    }
+  },
+  {
+    "id": 9,
+    "date": "2026-03-14",
+    "title": "La Grande Jatte'de Bir Pazar Öğleden Sonrası",
+    "image": "assets/images/grande-jatte.jpg",
+    "artist": "Georges Seurat",
+    "period": "Post-İzlenimcilik",
+    "region": "Fransa",
+    "year": "1884–1886",
+    "description": "Noktacılık akımının şaheseri olan bu devasa tablo, Seurat'ın Seine Nehri'ndeki bir adada dinlenen Parisli figürleri saf renk noktalayarak iki yılda oluşturduğu eserdir. Bilimsel renk teorisine dayanan bu yaklaşım, İzlenimcilik'ten köklü bir kopuşu temsil eder.",
+    "options": {
+      "artist": { "correct": "Georges Seurat",    "wrong": ["Paul Signac", "Camille Pissarro", "Paul Gauguin"] },
+      "period": { "correct": "Post-İzlenimcilik",  "wrong": ["İzlenimcilik", "Fovizm", "Realizm"] },
+      "region": { "correct": "Fransa",             "wrong": ["Belçika", "Hollanda", "İngiltere"] }
+    }
+  },
+  {
+    "id": 10,
+    "date": "2026-03-15",
+    "title": "Öpücük",
+    "image": "assets/images/the-kiss.jpg",
+    "artist": "Gustav Klimt",
+    "period": "Art Nouveau",
+    "region": "Viyana, Avusturya",
+    "year": "1907–1908",
+    "description": "Klimt'in en ünlü eseri, altın yaprak ve geometrik desenlerle bezenmiş, birbirine sarılmış bir çifti betimler. \"Altın Dönemi\"nde yaratılan bu tablo, Sembolizm ve Art Nouveau akımlarının doruk noktasını simgeler; Viyana'daki Belvedere Müzesi'nde sergilenmektedir.",
+    "options": {
+      "artist": { "correct": "Gustav Klimt",      "wrong": ["Egon Schiele", "Oskar Kokoschka", "Franz Marc"] },
+      "period": { "correct": "Art Nouveau",        "wrong": ["Dışavurumculuk", "Sembolizm", "Jugendstil"] },
+      "region": { "correct": "Viyana, Avusturya", "wrong": ["Münih, Almanya", "Paris, Fransa", "Prag, Çekya"] }
+    }
+  },
+  {
+    "id": 11,
+    "date": "2026-03-16",
+    "title": "Amerikan Gotiği",
+    "image": "assets/images/american-gothic.jpg",
+    "artist": "Grant Wood",
+    "period": "Amerikan Bölgeselciliği",
+    "region": "Amerika Birleşik Devletleri",
+    "year": "1930",
+    "description": "20. yüzyıl Amerikan sanatının en tanınan imgelerinden biri olan bu tablo, gotik pencereli beyaz ahşap bir evin önünde duran çatçı-çiftçi ve kızını betimler. Wood, ikonik çifti canlandırmak için kız kardeşi ile dişçisini model olarak kullanmıştır.",
+    "options": {
+      "artist": { "correct": "Grant Wood",                "wrong": ["Edward Hopper", "Andrew Wyeth", "Thomas Hart Benton"] },
+      "period": { "correct": "Amerikan Bölgeselciliği",   "wrong": ["Sosyal Realizm", "Modernizm", "Dışavurumculuk"] },
+      "region": { "correct": "Amerika Birleşik Devletleri", "wrong": ["Kanada", "İngiltere", "Avustralya"] }
+    }
+  },
+  {
+    "id": 12,
+    "date": "2026-03-17",
+    "title": "Feryat",
+    "image": "assets/images/the-scream.jpg",
+    "artist": "Edvard Munch",
+    "period": "Sembolizm",
+    "region": "Norveç",
+    "year": "1893",
+    "description": "Modern insanın bunaltısını simgeleyen Feryat, günbatımında kıvrımlı kırmızı gökyüzünün altında çığlık atan bir figürü betimler. Munch'un kendi deneyimlerine dayandığı bu eser, 20. yüzyıl Dışavurumculuk akımının müjdecisi sayılmaktadır.",
+    "options": {
+      "artist": { "correct": "Edvard Munch",    "wrong": ["Ernst Ludwig Kirchner", "Egon Schiele", "Oskar Kokoschka"] },
+      "period": { "correct": "Sembolizm",        "wrong": ["Dışavurumculuk", "Post-İzlenimcilik", "Art Nouveau"] },
+      "region": { "correct": "Norveç",           "wrong": ["İsveç", "Danimarka", "Finlandiya"] }
+    }
+  },
+  {
+    "id": 13,
+    "date": "2026-03-18",
+    "title": "Su Nilüferleri",
+    "image": "assets/images/water-lilies.jpg",
+    "artist": "Claude Monet",
+    "period": "İzlenimcilik",
+    "region": "Fransa",
+    "year": "c. 1906",
+    "description": "Monet'nin Giverny'deki bahçesindeki havuzu konu alan bu dizi, suyun yüzeyi üzerindeki ışığın değişimini çarpıcı biçimde yansıtır. Yaklaşık 250 tablodan oluşan bu büyük seri, İzlenimciliğin en iddialı projelerinden biridir.",
+    "options": {
+      "artist": { "correct": "Claude Monet",       "wrong": ["Pierre-Auguste Renoir", "Edgar Degas", "Camille Pissarro"] },
+      "period": { "correct": "İzlenimcilik",        "wrong": ["Post-İzlenimcilik", "Realizm", "Barok"] },
+      "region": { "correct": "Fransa",              "wrong": ["Belçika", "İngiltere", "Hollanda"] }
+    }
+  },
+  {
+    "id": 14,
+    "date": "2026-03-19",
+    "title": "Guernica",
+    "image": "assets/images/guernica.jpg",
+    "artist": "Pablo Picasso",
+    "period": "Kübizm",
+    "region": "İspanya",
+    "year": "1937",
+    "description": "İspanya İç Savaşı sırasında Nazilerin Bask kasabası Guernica'yı bombalamasını konu alan bu devasa tablo, Picasso'nun savaşın vahşetine duyduğu öfkenin ifadesidir. Siyah-beyaz tonlarıyla çarpıcı bir dram yaratan bu eser, 20. yüzyılın en güçlü siyasi sanat yapıtlarından biridir.",
+    "options": {
+      "artist": { "correct": "Pablo Picasso",  "wrong": ["Georges Braque", "Juan Gris", "Fernand Léger"] },
+      "period": { "correct": "Kübizm",          "wrong": ["Sürrealizm", "Dışavurumculuk", "Fovizm"] },
+      "region": { "correct": "İspanya",         "wrong": ["Fransa", "İtalya", "Portekiz"] }
+    }
+  },
+  {
+    "id": 15,
+    "date": "2026-03-20",
+    "title": "Güneşin Doğuşu: İzlenim",
+    "image": "assets/images/impression-sunrise.jpg",
+    "artist": "Claude Monet",
+    "period": "İzlenimcilik",
+    "region": "Fransa",
+    "year": "1872",
+    "description": "Fransa'nın Le Havre limanını sabah sisinde tasvir eden bu tablo, \"İzlenimcilik\" sanat akımına adını vermiştir. Eleştirmenler başlangıçta alay etmek için bu terimi kullansa da zaman içinde akımın resmi adı haline gelmiştir.",
+    "options": {
+      "artist": { "correct": "Claude Monet",       "wrong": ["Camille Pissarro", "Alfred Sisley", "Berthe Morisot"] },
+      "period": { "correct": "İzlenimcilik",        "wrong": ["Realizm", "Post-İzlenimcilik", "Barok"] },
+      "region": { "correct": "Fransa",              "wrong": ["İngiltere", "Belçika", "Hollanda"] }
+    }
+  },
+  {
+    "id": 16,
+    "date": "2026-03-21",
+    "title": "Gece Bekçileri (Nighthawks)",
+    "image": "assets/images/nighthawks.jpg",
+    "artist": "Edward Hopper",
+    "period": "Amerikan Modernizmi",
+    "region": "Amerika Birleşik Devletleri",
+    "year": "1942",
+    "description": "Gece geç saatlerde bir lokanta köşesinde oturan yalnız insanları konu alan bu tablo, modern yaşamın yabancılaşmasını en çarpıcı biçimde ortaya koyan eserlerden biridir. Hopper'ın ışığı kullanma biçimi, sinemanın da ilham kaynağı olmuştur.",
+    "options": {
+      "artist": { "correct": "Edward Hopper",            "wrong": ["Grant Wood", "Andrew Wyeth", "Georgia O'Keeffe"] },
+      "period": { "correct": "Amerikan Modernizmi",       "wrong": ["Amerikan Bölgeselciliği", "Soyut Dışavurumculuk", "Realizm"] },
+      "region": { "correct": "Amerika Birleşik Devletleri", "wrong": ["Kanada", "İngiltere", "Fransa"] }
+    }
+  },
+  {
+    "id": 17,
+    "date": "2026-03-22",
+    "title": "Arnolfini Evlilik Portresi",
+    "image": "assets/images/arnolfini.jpg",
+    "artist": "Jan van Eyck",
+    "period": "Kuzey Rönesansı",
+    "region": "Flaman Hollandası",
+    "year": "1434",
+    "description": "Bu eserde bir İtalyan tüccar ve karısı son derece ayrıntılı biçimde resmedilmiştir. Arka plandaki aynada yansıyan iki gizli figür, Van Eyck'in yüksek teknik ustalığının ve gizli sembollerin bütünleştiği muazzam bir detay olarak kabul edilir.",
+    "options": {
+      "artist": { "correct": "Jan van Eyck",          "wrong": ["Rogier van der Weyden", "Petrus Christus", "Hans Memling"] },
+      "period": { "correct": "Kuzey Rönesansı",        "wrong": ["İtalyan Rönesansı", "Barok", "Gotik"] },
+      "region": { "correct": "Flaman Hollandası",      "wrong": ["Hollanda", "Almanya", "Fransa"] }
+    }
+  },
+  {
+    "id": 18,
+    "date": "2026-03-23",
+    "title": "3 Mayıs 1808",
+    "image": "assets/images/third-of-may.jpg",
+    "artist": "Francisco Goya",
+    "period": "Romantizm",
+    "region": "İspanya",
+    "year": "1814",
+    "description": "Napolyon'un İspanya'yı işgali sırasında kurşuna dizilen Madridlileri tasvir eden bu tablo, savaş karşıtı sanatın en güçlü örneklerinden biridir. Goya'nın dramatik ışık kullanımı ve kurbanların insancıl betimlemesi, sonraki yüzyıllar boyunca pek çok sanatçıyı etkilemiştir.",
+    "options": {
+      "artist": { "correct": "Francisco Goya",    "wrong": ["Diego Velázquez", "El Greco", "Francisco de Zurbarán"] },
+      "period": { "correct": "Romantizm",          "wrong": ["Barok", "Neo-Klasizm", "Realizm"] },
+      "region": { "correct": "İspanya",            "wrong": ["Fransa", "İtalya", "Portekiz"] }
+    }
+  }
+]

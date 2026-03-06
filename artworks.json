@@ -1,0 +1,177 @@
+[
+  {
+    "id": 1,
+    "date": "2026-03-06",
+    "title": "The Birth of Venus",
+    "image": "images/birth-of-venus.jpg",
+    "artist": "Sandro Botticelli",
+    "period": "Early Renaissance",
+    "region": "Florence, Italy",
+    "year": "c. 1484–1486",
+    "description": "One of the most celebrated Renaissance masterpieces, The Birth of Venus depicts the goddess Venus emerging from the sea on a scallop shell. Commissioned by the Medici family, the painting blends classical mythology with Renaissance idealism and remains an icon of Western art.",
+    "questions": {
+      "artist": {
+        "correct": "Sandro Botticelli",
+        "incorrect": ["Leonardo da Vinci", "Raphael", "Michelangelo"]
+      },
+      "period": {
+        "correct": "Early Renaissance",
+        "incorrect": ["Baroque", "Mannerism", "High Renaissance"]
+      },
+      "region": {
+        "correct": "Florence, Italy",
+        "incorrect": ["Venice, Italy", "Rome, Italy", "Milan, Italy"]
+      }
+    }
+  },
+  {
+    "id": 2,
+    "date": "2026-03-07",
+    "title": "Girl with a Pearl Earring",
+    "image": "images/girl-pearl-earring.jpg",
+    "artist": "Johannes Vermeer",
+    "period": "Dutch Golden Age",
+    "region": "The Netherlands",
+    "year": "c. 1665",
+    "description": "Often called the 'Mona Lisa of the North,' this masterpiece by Vermeer is a tronie — a study of an unknown model wearing an exotic costume and an oversized pearl earring. It demonstrates Vermeer's extraordinary skill with light and texture.",
+    "questions": {
+      "artist": {
+        "correct": "Johannes Vermeer",
+        "incorrect": ["Rembrandt van Rijn", "Frans Hals", "Jan Steen"]
+      },
+      "period": {
+        "correct": "Dutch Golden Age",
+        "incorrect": ["Baroque", "Rococo", "Impressionism"]
+      },
+      "region": {
+        "correct": "The Netherlands",
+        "incorrect": ["Flanders, Belgium", "France", "Germany"]
+      }
+    }
+  },
+  {
+    "id": 3,
+    "date": "2026-03-08",
+    "title": "The Starry Night",
+    "image": "images/starry-night.jpg",
+    "artist": "Vincent van Gogh",
+    "period": "Post-Impressionism",
+    "region": "France",
+    "year": "1889",
+    "description": "Painted while Van Gogh was in the Saint-Paul-de-Mausole asylum, The Starry Night depicts a swirling night sky over a sleeping village. With its expressive brushwork and emotional intensity, it became one of the most recognized paintings in Western art.",
+    "questions": {
+      "artist": {
+        "correct": "Vincent van Gogh",
+        "incorrect": ["Paul Gauguin", "Paul Cézanne", "Georges Seurat"]
+      },
+      "period": {
+        "correct": "Post-Impressionism",
+        "incorrect": ["Impressionism", "Fauvism", "Expressionism"]
+      },
+      "region": {
+        "correct": "France",
+        "incorrect": ["The Netherlands", "Belgium", "Germany"]
+      }
+    }
+  },
+  {
+    "id": 4,
+    "date": "2026-03-09",
+    "title": "The Great Wave off Kanagawa",
+    "image": "images/great-wave.jpg",
+    "artist": "Katsushika Hokusai",
+    "period": "Edo Period",
+    "region": "Japan",
+    "year": "c. 1831",
+    "description": "The most famous work from Hokusai's series 'Thirty-six Views of Mount Fuji,' this woodblock print captures a towering wave threatening fishing boats. It is an iconic image of Japanese art and a symbol of the power and beauty of nature.",
+    "questions": {
+      "artist": {
+        "correct": "Katsushika Hokusai",
+        "incorrect": ["Utagawa Hiroshige", "Kitagawa Utamaro", "Utagawa Kuniyoshi"]
+      },
+      "period": {
+        "correct": "Edo Period",
+        "incorrect": ["Meiji Period", "Heian Period", "Kamakura Period"]
+      },
+      "region": {
+        "correct": "Japan",
+        "incorrect": ["China", "Korea", "Vietnam"]
+      }
+    }
+  },
+  {
+    "id": 5,
+    "date": "2026-03-10",
+    "title": "Las Meninas",
+    "image": "images/las-meninas.jpg",
+    "artist": "Diego Velázquez",
+    "period": "Baroque",
+    "region": "Spain",
+    "year": "1656",
+    "description": "Considered one of the most important paintings in Western art history, Las Meninas presents a complex composition showing the young Infanta Margaret Theresa surrounded by her ladies-in-waiting. Velázquez himself appears in the painting, creating a fascinating puzzle about perspective and royal portraiture.",
+    "questions": {
+      "artist": {
+        "correct": "Diego Velázquez",
+        "incorrect": ["Francisco Goya", "El Greco", "Francisco de Zurbarán"]
+      },
+      "period": {
+        "correct": "Baroque",
+        "incorrect": ["Renaissance", "Mannerism", "Rococo"]
+      },
+      "region": {
+        "correct": "Spain",
+        "incorrect": ["Portugal", "Italy", "France"]
+      }
+    }
+  },
+  {
+    "id": 6,
+    "date": "2026-03-11",
+    "title": "A Sunday on La Grande Jatte",
+    "image": "images/grande-jatte.jpg",
+    "artist": "Georges Seurat",
+    "period": "Post-Impressionism",
+    "region": "France",
+    "year": "1884–1886",
+    "description": "A masterpiece of Pointillism, Seurat spent two years applying tiny dots of pure color to create this monumental depiction of Parisians relaxing on an island in the Seine. It marked a scientific and methodical departure from the spontaneity of Impressionism.",
+    "questions": {
+      "artist": {
+        "correct": "Georges Seurat",
+        "incorrect": ["Paul Signac", "Camille Pissarro", "Paul Gauguin"]
+      },
+      "period": {
+        "correct": "Post-Impressionism",
+        "incorrect": ["Impressionism", "Fauvism", "Realism"]
+      },
+      "region": {
+        "correct": "France",
+        "incorrect": ["Belgium", "The Netherlands", "England"]
+      }
+    }
+  },
+  {
+    "id": 7,
+    "date": "2026-03-12",
+    "title": "The School of Athens",
+    "image": "images/school-of-athens.jpg",
+    "artist": "Raphael",
+    "period": "High Renaissance",
+    "region": "Rome, Italy",
+    "year": "1509–1511",
+    "description": "A fresco adorning the wall of the Apostolic Palace in the Vatican, Raphael's School of Athens gathers the greatest philosophers of antiquity in an idealized architectural setting. Plato and Aristotle stand at its center, flanked by historical figures like Socrates, Euclid, and Pythagoras.",
+    "questions": {
+      "artist": {
+        "correct": "Raphael",
+        "incorrect": ["Michelangelo", "Leonardo da Vinci", "Titian"]
+      },
+      "period": {
+        "correct": "High Renaissance",
+        "incorrect": ["Early Renaissance", "Mannerism", "Baroque"]
+      },
+      "region": {
+        "correct": "Rome, Italy",
+        "incorrect": ["Florence, Italy", "Venice, Italy", "Naples, Italy"]
+      }
+    }
+  }
+]
